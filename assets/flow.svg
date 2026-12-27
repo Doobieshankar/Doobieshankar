@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<style>.flow{stroke-dasharray:6 8;animation:d 1.4s linear infinite}@keyframes d{to{stroke-dashoffset:-28}}</style>
+<rect width="1200" height="360" rx="22" fill="#070709"/><rect x=".5" y=".5" width="1199" height="359" rx="22" fill="none" stroke="#191b1d"/>
+<text x="40" y="52" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#4ef2aa">AGENTFLOW · ORCHESTRATOR_CHAT</text>
+<text x="40" y="80" font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#95989f">“Show Acme's overdue invoices and any bills we still owe them.”</text>
+<rect x="40" y="130" width="200" height="68" rx="14" fill="#0e0f12" stroke="#191b1d"/><text x="58" y="160" font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f2f2f2">User prompt</text><text x="58" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#95989f">JWT · session</text>
+<rect x="290" y="130" width="210" height="68" rx="14" fill="#0e0f12" stroke="#191b1d"/><text x="308" y="160" font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f2f2f2">Role check</text><text x="308" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#95989f">RBAC · departments</text>
+<rect x="550" y="130" width="220" height="68" rx="14" fill="#0e0f12" stroke="#4ef2aa"/><text x="568" y="160" font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f2f2f2">Orchestrator</text><text x="568" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#95989f">Azure OpenAI routing</text>
+<rect x="830" y="104" width="170" height="68" rx="14" fill="#0e0f12" stroke="#4ef2aa"/><text x="848" y="134" font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f2f2f2">Sales agent</text><text x="848" y="156" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#95989f">search_invoices</text>
+<rect x="830" y="214" width="170" height="68" rx="14" fill="#0e0f12" stroke="#4ef2aa"/><text x="848" y="244" font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f2f2f2">Payables agent</text><text x="848" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#95989f">search_bills</text>
+<rect x="1040" y="159" width="130" height="68" rx="14" fill="#0e0f12" stroke="#191b1d"/><text x="1058" y="189" font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#f2f2f2">QuickBooks</text><text x="1058" y="211" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#95989f">MCP tools</text>
+<g fill="none" stroke-width="2">
+<path d="M240 164H290" stroke="#4ef2aa" class="flow"/>
+<path d="M500 164H550" stroke="#4ef2aa" class="flow"/>
+<path d="M770 156C800 156 800 138 830 138" stroke="#4ef2aa" class="flow"/>
+<path d="M770 172C800 172 800 248 830 248" stroke="#4ef2aa" class="flow"/>
+<path d="M915 172V214" stroke="#52cff3" class="flow"/>
+<path d="M1000 138C1020 138 1020 186 1040 186" stroke="#f2f2f2" stroke-opacity=".35"/>
+<path d="M1000 248C1020 248 1020 200 1040 200" stroke="#f2f2f2" stroke-opacity=".35"/>
+</g>
+<text font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#52cff3"><tspan x="926" y="190">Ask Another</tspan><tspan x="926" y="204">Department</tspan></text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5">
+<rect x="40" y="306" width="1120" height="1" fill="#191b1d"/>
+<text x="40" y="336" fill="#95989f"><tspan fill="#4ef2aa">●</tspan> role + department access   <tspan fill="#4ef2aa">●</tspan> confidence threshold + keyword fallback   <tspan fill="#52cff3">●</tspan> agent-to-agent with internal tokens   <tspan fill="#4ef2aa">●</tspan> n8n agents on our server</text>
+</g>
+</svg>

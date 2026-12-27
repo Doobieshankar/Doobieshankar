@@ -1,238 +1,111 @@
 <div align="center">
 
-<img src="./header.svg" alt="Shankar D — Full Stack Developer" width="100%"/>
+<img src="./assets/hero.svg" alt="Shankar D · AI Software Engineer · multi-agent systems" width="100%"/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Doobieshankar&color=7c3aed&style=flat-square&label=PROFILE+VIEWS)](https://github.com/Doobieshankar)
-[![Portfolio](https://img.shields.io/badge/↗_Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=a78bfa)](https://portfolio-shankar-beryl.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/shankar-d-ba0528236/)
-[![Resume](https://img.shields.io/badge/Resume-0d1117?style=flat-square&logo=googledrive&logoColor=34d399)](https://drive.google.com/file/d/1hqlkV9GQEgE4INcLcDYcOyau2w6MH1OP/view)
-![Status](https://img.shields.io/badge/●_Employed_@_Gotoz-22c55e?style=flat-square&labelColor=0d1117)
+<br/>
+
+<a href="https://portfolio-shankar-beryl.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0e0f12?style=for-the-badge&logo=vercel&logoColor=4ef2aa&labelColor=0e0f12" alt="Portfolio"/></a>
+<a href="https://portfolio-shankar-beryl.vercel.app/Shankar_D_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0e0f12?style=for-the-badge&logo=readthedocs&logoColor=4ef2aa&labelColor=0e0f12" alt="Resume"/></a>
+<a href="https://www.linkedin.com/in/shankar-d-ba0528236/"><img src="https://img.shields.io/badge/LinkedIn-0e0f12?style=for-the-badge&logo=linkedin&logoColor=52cff3&labelColor=0e0f12" alt="LinkedIn"/></a>
+<a href="mailto:sivashankar112001@gmail.com"><img src="https://img.shields.io/badge/Email-0e0f12?style=for-the-badge&logo=gmail&logoColor=4ef2aa&labelColor=0e0f12" alt="Email"/></a>
+
+<img src="./assets/div-identity.svg" width="100%" alt="Identity, with signal"/>
 
 </div>
 
----
-
-## `$ whoami`
-
-```json
-{
-  "name"        : "Shankar D",
-  "location"    : "Tiruppur, Tamil Nadu, India",
-  "current_role": "Full Stack Developer @ Gotoz (2026 → Present)",
-  "education"   : "B.Sc Computer Science — Govt. Arts & Science College, Ooty (2019–2022)",
-  "prev_role"   : "Technical Trainer @ CADD Centre, Tiruppur (2023–2026)",
-  "trained"     : "30+ students in Python, Java & Data Analytics",
-  "languages"   : ["Tamil (Native)", "English (Professional)", "Japanese (Beginner)"],
-  "passion"     : "AI Automation · Scalable APIs · RAG Systems · LLM Pipelines"
-}
+```yaml
+name:       Shankar D
+role:       AI Software Engineer @ Gotoz   # client project: Harmonizers.ai
+building:   multi-agent core of AgentFlow (agenticAI)
+focus:      [multi-agent systems, agent orchestration, MCP tools, RBAC]
+before:     freelance full-stack (2 live client sites) · technical trainer (30+ students)
+moving_to:  Bengaluru · open to on-site roles in Bengaluru & Mysuru
+languages:  [Tamil (native), English, Kannada (basic)]
 ```
 
----
+<div align="center">
 
-## `$ cat experience.log`
+<img src="./assets/div-build.svg" width="100%" alt="What moves the work"/>
 
-```
-[2026 → NOW]  Full Stack Developer · Gotoz, Tiruppur
-              ├─ Building an AI Automation Platform (n8n-based)
-              ├─ RAG backend with ChromaDB · LLM integrations
-              ├─ React frontend — light/dark UI, workflow dashboards
-              ├─ Dockerized full stack deployment (frontend + backend)
-              ├─ Email-triggered debug chat on workflow failures
-              ├─ Error log extraction from n8n execution pipelines
-              └─ Working with: n8n · Python · React · Docker · ChromaDB · LLMs
+<img src="./assets/flow.svg" width="100%" alt="AgentFlow: prompt, role check, orchestrator, department agents with QuickBooks MCP tools, agents asking each other for data"/>
 
-[2023 → 2026] Technical Trainer · CADD Centre, Tiruppur
-              ├─ Trained 30+ students in Python, Java, Data Analytics
-              ├─ Improved student project completion rates by 30%
-              └─ Promoted emerging technologies to new learners
+</div>
 
-[2019 → 2022] B.Sc Computer Science
-              └─ Govt. Arts and Science College, Ooty · CGPA: 7.1
-```
+- **Department agents** (sales, customers, payables, finance, inventory, HR), each an n8n AI agent workflow with its own QuickBooks MCP tools
+- **Orchestrator chat** that checks role and department access, routes with Azure OpenAI (confidence threshold + keyword fallback) and keeps session memory
+- **Ask Another Department**: agents fetch data from each other through internal service tokens, only where the user has access
+- **Role management**: super admin, department membership and role-based agent grants · Flask API with 180+ endpoints
 
----
+<div align="center">
 
-## `$ ls ./projects`
+<img src="./assets/div-tools.svg" width="100%" alt="The tools behind the signal"/>
+
+<img src="https://img.shields.io/badge/Python-0e0f12?style=for-the-badge&logo=python&logoColor=4ef2aa&labelColor=0e0f12" alt="Python"/>
+<img src="https://img.shields.io/badge/Flask-0e0f12?style=for-the-badge&logo=flask&logoColor=4ef2aa&labelColor=0e0f12" alt="Flask"/>
+<img src="https://img.shields.io/badge/FastAPI-0e0f12?style=for-the-badge&logo=fastapi&logoColor=4ef2aa&labelColor=0e0f12" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Django%20REST-0e0f12?style=for-the-badge&logo=django&logoColor=4ef2aa&labelColor=0e0f12" alt="Django REST"/>
+<img src="https://img.shields.io/badge/Azure%20OpenAI-0e0f12?style=for-the-badge&logo=openai&logoColor=4ef2aa&labelColor=0e0f12" alt="Azure OpenAI"/>
+<img src="https://img.shields.io/badge/LangGraph-0e0f12?style=for-the-badge&logo=langchain&logoColor=4ef2aa&labelColor=0e0f12" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/LangChain-0e0f12?style=for-the-badge&logo=langchain&logoColor=4ef2aa&labelColor=0e0f12" alt="LangChain"/>
+<img src="https://img.shields.io/badge/n8n-0e0f12?style=for-the-badge&logo=n8n&logoColor=4ef2aa&labelColor=0e0f12" alt="n8n"/>
+<img src="https://img.shields.io/badge/MCP-0e0f12?style=for-the-badge&logo=anthropic&logoColor=4ef2aa&labelColor=0e0f12" alt="MCP"/>
+<img src="https://img.shields.io/badge/ChromaDB-0e0f12?style=for-the-badge&logo=databricks&logoColor=4ef2aa&labelColor=0e0f12" alt="ChromaDB"/>
+<img src="https://img.shields.io/badge/PostgreSQL-0e0f12?style=for-the-badge&logo=postgresql&logoColor=4ef2aa&labelColor=0e0f12" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Docker-0e0f12?style=for-the-badge&logo=docker&logoColor=4ef2aa&labelColor=0e0f12" alt="Docker"/>
+<img src="https://img.shields.io/badge/React-0e0f12?style=for-the-badge&logo=react&logoColor=4ef2aa&labelColor=0e0f12" alt="React"/>
+<img src="https://img.shields.io/badge/TypeScript-0e0f12?style=for-the-badge&logo=typescript&logoColor=4ef2aa&labelColor=0e0f12" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Next.js-0e0f12?style=for-the-badge&logo=nextdotjs&logoColor=4ef2aa&labelColor=0e0f12" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0e0f12?style=for-the-badge&logo=tailwindcss&logoColor=4ef2aa&labelColor=0e0f12" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Linux-0e0f12?style=for-the-badge&logo=linux&logoColor=4ef2aa&labelColor=0e0f12" alt="Linux"/>
+<img src="https://img.shields.io/badge/Nginx-0e0f12?style=for-the-badge&logo=nginx&logoColor=4ef2aa&labelColor=0e0f12" alt="Nginx"/>
+
+<img src="./assets/div-projects.svg" width="100%" alt="Built, shipped, shared"/>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🤖 AI Automation Platform** *(Gotoz — Production)*
-```
-Stack  → n8n · Python · React · Docker
-         ChromaDB · LLMs · RAG · FastAPI
-Status → Active Development
-```
-Enterprise AI automation platform with visual workflow builder, RAG-powered chat, LLM integrations, Docker deployment, and real-time error debugging via email-triggered chat interface.
+### 🛍️ [Transfinity](https://transfinity.shop)
+Live fashion store · 12 DRF apps · 110+ API routes · Razorpay, Google sign-in, JWT
+<br/><sub>`Django REST` `React` `TypeScript` `PostgreSQL`</sub>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**📱 Instagram Reel Auto-Poster** *(Personal)*
-```
-Stack  → Ollama · ComfyUI · Coqui TTS
-         MoviePy · n8n · Cloudflare
-         Instagram Graph API
-Status → Live (local, CPU-only)
-```
-Fully local AI pipeline — LLM writes scripts, SD generates images, TTS voices it, MoviePy renders 1080×1920 video, auto-posts to Instagram. Zero cloud APIs.
+### 🧁 [Bun & Brownie](https://bun-and-brownie.vercel.app)
+Live site for a Tumkur bakery with an admin CMS on Neon Postgres and Vercel Blob
+<br/><sub>`Next.js` `TypeScript` `Tailwind CSS`</sub>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🛒 React + Django E-Commerce**
-```
-Stack  → Django REST · React · Redux
-         ShadCN UI · SQL · JWT Auth
-Status → In Progress
-```
-Full-stack app with DRF backend, Redux state management, authentication, and persistent sessions.
-
-[![Repo](https://img.shields.io/badge/View_Repo-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/Doobieshankar/react-vite-with-python)
+### 🎬 [Instagram Reel Auto-Poster](https://github.com/Doobieshankar/Instagram-Reel-Auto-Poster)
+Fully local 6-stage generative AI pipeline with an LLM moderation check before publishing
+<br/><sub>`Ollama` `Stable Diffusion` `Coqui TTS` `MoviePy`</sub>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🛍️ MERN E-Commerce Platform**
-```
-Stack  → React · Node.js · Express
-         MongoDB · Stripe Payments
-Status → In Progress
-```
-Full e-commerce platform with product catalog, shopping cart, admin panel, and Stripe payments.
-
-[![Repo](https://img.shields.io/badge/View_Repo-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/Doobieshankar/Ecommerce-MERN-JVL)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**🌐 3D Portfolio with Three.js**
-```
-Stack  → React · Three.js · EmailJS
-         Tailwind CSS · GitHub Pages
-Status → Live
-```
-Interactive 3D portfolio with animated scenes and integrated contact form via EmailJS.
-
-[![Live](https://img.shields.io/badge/View_Live-0d1117?style=flat-square&logo=github&logoColor=a78bfa)](https://doobieshankar.github.io/portfolio/)
-
-</td>
-<td width="50%">
-
-**☁️ AWS Static Website Hosting**
-```
-Stack  → S3 · Route 53 · CloudFront
-         Freenom · SSL Certificate
-Status → Deployed
-```
-Production-grade static hosting with CDN, custom domain, and full SSL setup.
-
-[![Docs](https://img.shields.io/badge/View_Docs-0d1117?style=flat-square&logo=googledrive&logoColor=fbbf24)](https://drive.google.com/drive/folders/1WRgXb3HPDaS0NzZ46B729-XSHcZr6w-W)
+### ✨ [Portfolio](https://github.com/Doobieshankar/portfolio-shankar)
+Dark single-page site with a live orchestrator demo and agent architecture diagram
+<br/><sub>`Next.js` `React` `Tailwind CSS` `Framer Motion`</sub>
 
 </td>
 </tr>
 </table>
 
----
+<img src="./assets/div-momentum.svg" width="100%" alt="Momentum, made visible"/>
 
-## `$ cat tech_stack.json`
+<img src="./assets/signal.svg" width="100%" alt="180+ Flask API endpoints, 6 department agents, 2 live client sites, 30+ students trained, 27 public repos"/>
 
-**Languages**
+<img height="170" src="https://streak-stats.demolab.com?user=Doobieshankar&background=070709&border=191b1d&stroke=191b1d&ring=4ef2aa&fire=4ef2aa&currStreakNum=f2f2f2&sideNums=f2f2f2&currStreakLabel=4ef2aa&sideLabels=95989f&dates=95989f" alt="GitHub streak"/>
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=a78bfa)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=fbbf24)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=38bdf8)
-![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=f97316)
-![C](https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=64748b)
-![C++](https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=cplusplus&logoColor=64748b)
+<img width="100%" src="https://ghchart.rshah.org/4ef2aa/Doobieshankar" alt="Contribution activity"/>
 
-**Backend**
+<br/><br/>
 
-![Django REST](https://img.shields.io/badge/Django_REST-0d1117?style=flat-square&logo=django&logoColor=34d399)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=22c55e)
-![Express.js](https://img.shields.io/badge/Express.js-0d1117?style=flat-square&logo=express&logoColor=94a3b8)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=38bdf8)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=38bdf8)
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=e2e8f0)
-![Vue.js](https://img.shields.io/badge/Vue.js-0d1117?style=flat-square&logo=vuedotjs&logoColor=34d399)
-![Redux](https://img.shields.io/badge/Redux-0d1117?style=flat-square&logo=redux&logoColor=a78bfa)
-![Three.js](https://img.shields.io/badge/Three.js-0d1117?style=flat-square&logo=threedotjs&logoColor=e2e8f0)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=38bdf8)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0d1117?style=flat-square&logo=framer&logoColor=a78bfa)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=38bdf8)
-![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=f97316)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=34d399)
-![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-0d1117?style=flat-square&logo=microsoftsqlserver&logoColor=f97316)
-![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=ef4444)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-0d1117?style=flat-square&logo=python&logoColor=a78bfa)
-
-**AI & Automation**
-
-![n8n](https://img.shields.io/badge/n8n-0d1117?style=flat-square&logo=n8n&logoColor=f97316)
-![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=flat-square&logo=ollama&logoColor=e2e8f0)
-![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=flat-square&logo=chainlink&logoColor=34d399)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-0d1117?style=flat-square&logo=python&logoColor=a78bfa)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-0d1117?style=flat-square&logo=openai&logoColor=34d399)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=amazonwebservices&logoColor=fbbf24)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=38bdf8)
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=f97316)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=fbbf24)
-![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=e2e8f0)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-0d1117?style=flat-square&logo=cloudflare&logoColor=fbbf24)
-![Postman](https://img.shields.io/badge/Postman-0d1117?style=flat-square&logo=postman&logoColor=f97316)
-![Figma](https://img.shields.io/badge/Figma-0d1117?style=flat-square&logo=figma&logoColor=a78bfa)
-
----
-
-## `$ cat focus.txt`
-
-```
-▸ AI Automation Platform ············· n8n workflows, RAG, LLM integrations @ Gotoz
-▸ RAG Systems ························ ChromaDB, vector search, context-aware chat
-▸ Scalable Django REST APIs ·········· auth, caching, rate limiting, DRF best practices
-▸ MERN & Django E-commerce ··········· full lifecycle: catalog, cart, payments, orders
-▸ System Design ······················ distributed systems, load balancing, CAP theorem
-▸ Database Performance ··············· indexing, query optimization, MS SQL & PostgreSQL
-▸ Local AI Pipelines ················· Ollama, ComfyUI, Coqui TTS, MoviePy automation
-```
-
----
-
-## `$ git log --stats`
-
-<div align="center">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Doobieshankar&show_icons=true&theme=tokyonight&bg_color=0d1117&border_color=21262d&title_color=a78bfa&icon_color=38bdf8&text_color=94a3b8&include_all_commits=true&count_private=true" height="170"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Doobieshankar&layout=compact&theme=tokyonight&bg_color=0d1117&border_color=21262d&title_color=a78bfa&text_color=94a3b8&langs_count=8" height="170"/>
-
-<img src="https://streak-stats.demolab.com/?user=Doobieshankar&theme=tokyonight&background=0d1117&border=21262d&ring=a78bfa&fire=38bdf8&currStreakLabel=34d399&sideLabels=94a3b8&dates=475569" width="720"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Doobieshankar&theme=tokyo-night&bg_color=0d1117&color=a78bfa&line=38bdf8&point=34d399" width="720"/>
-
-</div>
-
----
-
-<div align="center">
-
-*From Tiruppur, building things that scale ⚙️*
-
-[![Portfolio](https://img.shields.io/badge/↗_Portfolio-7c3aed?style=for-the-badge)](https://portfolio-shankar-beryl.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/Connect-2563eb?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shankar-d-ba0528236/)
-[![Resume](https://img.shields.io/badge/Resume-059669?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1hqlkV9GQEgE4INcLcDYcOyau2w6MH1OP/view)
+<a href="https://portfolio-shankar-beryl.vercel.app/"><img src="./assets/footer.svg" width="100%" alt="Let's build something agents can run"/></a>
 
 </div>
