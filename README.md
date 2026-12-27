@@ -1,44 +1,35 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Shankar D · AI Software Engineer · multi-agent systems" width="100%"/>
-
-<br/>
+<img src="./assets/chat.svg" width="100%" alt="A recruiter chats with Shankar's agents: experience_agent says he is an AI Software Engineer at Gotoz building the multi-agent core of AgentFlow for Harmonizers.ai; projects_agent explains the department agents with QuickBooks MCP tools; contact_agent says he is relocating to Bengaluru and can start in 10 to 15 days."/>
 
 <a href="https://portfolio-shankar-beryl.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0e0f12?style=for-the-badge&logo=vercel&logoColor=4ef2aa&labelColor=0e0f12" alt="Portfolio"/></a>
 <a href="https://portfolio-shankar-beryl.vercel.app/Shankar_D_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0e0f12?style=for-the-badge&logo=readthedocs&logoColor=4ef2aa&labelColor=0e0f12" alt="Resume"/></a>
 <a href="https://www.linkedin.com/in/shankar-d-ba0528236/"><img src="https://img.shields.io/badge/LinkedIn-0e0f12?style=for-the-badge&logo=linkedin&logoColor=52cff3&labelColor=0e0f12" alt="LinkedIn"/></a>
-<a href="mailto:sivashankar112001@gmail.com"><img src="https://img.shields.io/badge/Email-0e0f12?style=for-the-badge&logo=gmail&logoColor=4ef2aa&labelColor=0e0f12" alt="Email"/></a>
+<a href="mailto:sivashankar112001@gmail.com?subject=Role%20in%20Bengaluru"><img src="https://img.shields.io/badge/Email-0e0f12?style=for-the-badge&logo=gmail&logoColor=4ef2aa&labelColor=0e0f12" alt="Email"/></a>
 
-<img src="./assets/div-identity.svg" width="100%" alt="Identity, with signal"/>
+<br/><br/>
+
+<img src="./assets/r-experience.svg" width="100%" alt="experience_agent"/>
 
 </div>
 
-```yaml
-name:       Shankar D
-role:       AI Software Engineer @ Gotoz   # client project: Harmonizers.ai
-building:   multi-agent core of AgentFlow (agenticAI)
-focus:      [multi-agent systems, agent orchestration, MCP tools, RBAC]
-before:     freelance full-stack (2 live client sites) · technical trainer (30+ students)
-moving_to:  Bengaluru · open to on-site roles in Bengaluru & Mysuru
-languages:  [Tamil (native), English, Kannada (basic)]
-```
+| When | Role | What he shipped |
+|---|---|---|
+| **Apr 2026 → now** | **AI Software Engineer · Gotoz**<br/><sub>client project: [Harmonizers.ai](https://harmonizers.ai/)</sub> | Multi-agent core of AgentFlow: department agents with QuickBooks MCP tools, orchestrator chat with Azure OpenAI routing, Ask Another Department, role management, Flask API (180+ endpoints) |
+| **Aug 2025 → Apr 2026** | **Freelance Full-Stack Developer** | [Transfinity](https://transfinity.shop) (12 DRF apps, 110+ routes, Razorpay) and [Bun & Brownie](https://bun-and-brownie.vercel.app) (Next.js + admin CMS) |
+| **Feb 2023 → Jul 2025** | **Technical Trainer · CADD Centre** | Trained and mentored 30+ students in Python, Java and data analytics |
 
 <div align="center">
 
-<img src="./assets/div-build.svg" width="100%" alt="What moves the work"/>
+<img src="./assets/r-flow.svg" width="100%" alt="orchestrator"/>
 
 <img src="./assets/flow.svg" width="100%" alt="AgentFlow: prompt, role check, orchestrator, department agents with QuickBooks MCP tools, agents asking each other for data"/>
 
-</div>
+<br/><br/>
 
-- **Department agents** (sales, customers, payables, finance, inventory, HR), each an n8n AI agent workflow with its own QuickBooks MCP tools
-- **Orchestrator chat** that checks role and department access, routes with Azure OpenAI (confidence threshold + keyword fallback) and keeps session memory
-- **Ask Another Department**: agents fetch data from each other through internal service tokens, only where the user has access
-- **Role management**: super admin, department membership and role-based agent grants · Flask API with 180+ endpoints
+<img src="./assets/r-stack.svg" width="100%" alt="stack_agent"/>
 
-<div align="center">
-
-<img src="./assets/div-tools.svg" width="100%" alt="The tools behind the signal"/>
+<br/>
 
 <img src="https://img.shields.io/badge/Python-0e0f12?style=for-the-badge&logo=python&logoColor=4ef2aa&labelColor=0e0f12" alt="Python"/>
 <img src="https://img.shields.io/badge/Flask-0e0f12?style=for-the-badge&logo=flask&logoColor=4ef2aa&labelColor=0e0f12" alt="Flask"/>
@@ -59,7 +50,9 @@ languages:  [Tamil (native), English, Kannada (basic)]
 <img src="https://img.shields.io/badge/Linux-0e0f12?style=for-the-badge&logo=linux&logoColor=4ef2aa&labelColor=0e0f12" alt="Linux"/>
 <img src="https://img.shields.io/badge/Nginx-0e0f12?style=for-the-badge&logo=nginx&logoColor=4ef2aa&labelColor=0e0f12" alt="Nginx"/>
 
-<img src="./assets/div-projects.svg" width="100%" alt="Built, shipped, shared"/>
+<br/><br/>
+
+<img src="./assets/r-projects.svg" width="100%" alt="projects_agent"/>
 
 <table>
 <tr>
@@ -96,7 +89,7 @@ Dark single-page site with a live orchestrator demo and agent architecture diagr
 </tr>
 </table>
 
-<img src="./assets/div-momentum.svg" width="100%" alt="Momentum, made visible"/>
+<img src="./assets/r-signal.svg" width="100%" alt="stats_agent"/>
 
 <img src="./assets/signal.svg" width="100%" alt="180+ Flask API endpoints, 6 department agents, 2 live client sites, 30+ students trained, 27 public repos"/>
 
@@ -106,6 +99,6 @@ Dark single-page site with a live orchestrator demo and agent architecture diagr
 
 <br/><br/>
 
-<a href="https://portfolio-shankar-beryl.vercel.app/"><img src="./assets/footer.svg" width="100%" alt="Let's build something agents can run"/></a>
+<a href="mailto:sivashankar112001@gmail.com?subject=Role%20in%20Bengaluru"><img src="./assets/composer.svg" width="100%" alt="Your turn: email Shankar about a role in Bengaluru"/></a>
 
 </div>
