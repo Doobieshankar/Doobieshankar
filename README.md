@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/chat.svg" width="100%" alt="A recruiter chats with Shankar's agents: experience_agent says he is an AI Software Engineer at Gotoz building the multi-agent core of AgentFlow for Harmonizers.ai; projects_agent explains the department agents with QuickBooks MCP tools; contact_agent says he is relocating to Bengaluru and can start in 10 to 15 days."/>
+<img src="./assets/chat.svg" width="100%" alt="A recruiter chats with Shankar's agents: experience_agent says he is an AI Software Engineer at Gotoz building the multi-agent core of AgentFlow for Harmonizers.ai; projects_agent explains the department agents with QuickBooks MCP tools."/>
 
 <a href="https://portfolio-shankar-beryl.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0e0f12?style=for-the-badge&logo=vercel&logoColor=4ef2aa&labelColor=0e0f12" alt="Portfolio"/></a>
 <a href="https://portfolio-shankar-beryl.vercel.app/Shankar_D_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0e0f12?style=for-the-badge&logo=readthedocs&logoColor=4ef2aa&labelColor=0e0f12" alt="Resume"/></a>
